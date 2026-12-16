@@ -1,0 +1,1037 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>1win × Kyle Zellner — Three Months</title>
+<meta name="description" content="Three months of delivery, itemised, and a proposal for the next six.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231479FF'/%3E%3Ctext x='16' y='23' font-family='Helvetica,Arial' font-size='19' font-weight='bold' fill='%23fff' text-anchor='middle'%3E1%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#000; --panel:#0B0B0D; --line:#1E1E22;
+    --text:#fff; --muted:#8A8A93; --muted2:#5B5B63;
+    --blue:#1479FF;
+    --head:'Sora',system-ui,sans-serif; --body:'Inter',system-ui,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;overflow-x:hidden;scroll-padding-top:64px}
+  body{background:var(--bg);color:var(--text);font-family:var(--body);
+    -webkit-font-smoothing:antialiased;line-height:1.55;overflow-x:hidden}
+  h1,h2,h3,.head{font-family:var(--head);letter-spacing:-.02em}
+  a{color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+
+  /* ---------- NAV ---------- */
+  nav{position:sticky;top:0;z-index:50;background:rgba(0,0,0,.88);
+    backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+  nav .inner{max-width:1120px;margin:0 auto;padding:0 22px;height:56px;display:flex;align-items:center;gap:8px}
+  nav .mark{font-family:var(--head);font-weight:800;font-size:1.05rem;color:var(--blue)}
+  nav .x{color:var(--muted2);font-size:.82rem;margin-left:2px}
+  nav .links{margin-left:auto;display:flex;gap:2px}
+  nav a.navlink{display:inline-flex;align-items:center;min-height:44px;padding:0 11px;
+    text-decoration:none;color:var(--muted);font-size:.8rem;font-weight:500;
+    border-radius:8px;transition:color .15s,background .15s}
+  nav a.navlink:hover{color:#fff;background:#141418}
+  nav a.navlink.active{color:var(--blue)}
+  @media(max-width:900px){nav .links a.navlink{display:none}
+    nav .links a.navlink.keep{display:inline-flex;color:var(--blue);font-weight:600}}
+
+  /* ---------- HERO ---------- */
+  .hero{position:relative;padding:78px 0 70px;overflow:hidden}
+  .hero .glow{position:absolute;inset:0;
+    background:radial-gradient(880px 500px at 76% 16%,rgba(20,121,255,.15) 0%,transparent 62%)}
+  .hero .wrap{position:relative;z-index:2}
+  .herogrid{display:grid;grid-template-columns:1fr 258px;gap:50px;align-items:center}
+  .eyebrow{color:var(--blue);font-weight:700;font-size:.75rem;letter-spacing:.22em;text-transform:uppercase}
+  .hero h1{font-size:clamp(1.95rem,6.4vw,3.9rem);font-weight:800;line-height:1.04;margin-top:16px}
+  .hero h1 em{font-style:normal;color:var(--blue)}
+  .hero .sub{color:var(--muted);margin-top:18px;font-size:1.02rem;max-width:46ch}
+  .shot{position:relative;aspect-ratio:9/16;border-radius:16px;overflow:hidden;
+    border:1px solid var(--line);background:#0B0B0D center/cover no-repeat;
+    box-shadow:0 26px 60px rgba(0,0,0,.6)}
+  .shot .cap{position:absolute;left:0;right:0;bottom:0;padding:22px 15px 14px;
+    background:linear-gradient(180deg,transparent,rgba(0,0,0,.9) 62%)}
+  .shot .cap .n{font-family:var(--head);font-weight:800;font-size:1.3rem;letter-spacing:-.02em}
+  .shot .cap .l{color:var(--muted);font-size:.69rem;letter-spacing:.13em;text-transform:uppercase;margin-top:3px}
+  @media(max-width:820px){.herogrid{grid-template-columns:1fr;gap:32px}.shot{width:min(210px,56vw)}}
+
+  /* ---------- GOAL BAR ---------- */
+  .goal{margin-top:40px;max-width:760px}
+  .goal .track{position:relative;height:13px;border-radius:20px;background:#0C0C10;
+    border:1px solid var(--line);overflow:hidden}
+  .goal .fill{height:100%;width:0;border-radius:20px;background:linear-gradient(90deg,var(--blue),#6BAAFF);
+    transition:width 1.5s cubic-bezier(.2,.8,.2,1)}
+  .goal .mark{position:absolute;top:-5px;bottom:-5px;width:2px;background:#fff;opacity:.9;z-index:2}
+  .goal .cap{display:flex;justify-content:space-between;margin-top:11px;
+    font-size:.78rem;color:var(--muted2);gap:14px;flex-wrap:wrap}
+  .goal .cap b{color:var(--blue)}
+
+  /* ---------- STAT TILES ---------- */
+  .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);
+    border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:40px}
+  .stats .s{background:var(--panel);padding:22px 18px}
+  .stats .s .v{font-family:var(--head);font-weight:800;font-size:clamp(1.25rem,3.4vw,1.85rem);
+    line-height:1;letter-spacing:-.03em}
+  .stats .s .v.b{color:var(--blue)}
+  .stats .s .l{color:var(--muted);font-size:.7rem;margin-top:9px;letter-spacing:.11em;text-transform:uppercase}
+  @media(max-width:560px){.stats{grid-template-columns:1fr}}
+
+  /* ---------- SECTIONS ---------- */
+  section{padding:76px 0;border-top:1px solid var(--line)}
+  .sec-num{color:var(--blue);font-family:var(--head);font-weight:700;font-size:.75rem;
+    letter-spacing:.2em;text-transform:uppercase}
+  section h2{font-size:clamp(1.45rem,4vw,2.2rem);font-weight:800;margin-top:11px;line-height:1.12}
+  .lede{color:var(--muted);margin-top:15px;max-width:60ch;font-size:1rem}
+
+  /* ---------- MONTH HEADER ---------- */
+  .mhead{display:flex;flex-wrap:wrap;align-items:flex-end;gap:16px 34px;
+    margin-top:28px;padding-bottom:22px;border-bottom:1px solid var(--line)}
+  .mhead .big{font-family:var(--head);font-weight:800;letter-spacing:-.03em;
+    font-size:clamp(1.9rem,6vw,3rem);line-height:1}
+  .mhead .side{color:var(--muted);font-size:.9rem}
+  .mhead .side b{color:#fff;font-weight:600}
+  .badge{display:inline-flex;align-items:center;border:1px solid rgba(20,121,255,.45);
+    color:var(--blue);border-radius:30px;padding:5px 12px;font-size:.66rem;
+    font-weight:700;letter-spacing:.11em;text-transform:uppercase;vertical-align:middle}
+
+  /* ---------- FLAGSHIP ---------- */
+  .flag{display:grid;grid-template-columns:220px 1fr;gap:30px;align-items:center;
+    background:linear-gradient(115deg,rgba(20,121,255,.11),rgba(11,11,13,.9));
+    border:1px solid #1d3f73;border-radius:18px;padding:24px;margin-top:22px}
+  .flag .cover{aspect-ratio:9/16;border-radius:12px;background:#000 center/cover no-repeat;
+    border:1px solid var(--line);position:relative;display:block;text-decoration:none}
+  .flag .play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+    width:58px;height:58px;border-radius:50%;background:rgba(20,121,255,.92);
+    display:flex;align-items:center;justify-content:center;box-shadow:0 8px 26px rgba(0,0,0,.55);
+    transition:transform .15s}
+  .flag .cover:hover .play{transform:translate(-50%,-50%) scale(1.08)}
+  .flag .play svg{width:26px;height:26px;margin-left:3px}
+  .flag .role{color:var(--muted);text-transform:uppercase;letter-spacing:.1em;font-size:.72rem;margin:14px 0 4px}
+  .flag .fv{font-family:var(--head);font-size:clamp(2rem,6vw,3rem);font-weight:800;letter-spacing:-.03em;line-height:1}
+  .flag .fl{color:var(--muted);font-size:.72rem;text-transform:uppercase;letter-spacing:.11em;margin:4px 0 20px}
+  @media(max-width:760px){.flag{grid-template-columns:1fr;justify-items:center;text-align:center;padding:18px 14px;gap:6px}
+    .flag .cover{width:min(168px,48vw)}}
+
+  /* ---------- MONTH ROWS ---------- */
+  .bymonth{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:11px;margin:26px 0 30px}
+  .bymonth .bm{border:1px solid var(--line);border-radius:14px;padding:20px 18px;background:#0e0e12}
+  .bymonth .bm .k{color:var(--muted);font-size:.82rem;letter-spacing:.08em;text-transform:uppercase}
+  .bymonth .bm .v{font-family:var(--head);font-weight:800;font-size:2.1rem;margin-top:6px;letter-spacing:-.02em}
+  .bymonth .bm .s{color:var(--muted);font-size:.84rem;margin-top:4px}
+  .bymonth .bm.tot{border-color:rgba(20,121,255,.55);background:linear-gradient(135deg,rgba(20,121,255,.14),rgba(0,0,0,0))}
+  .bymonth .bm.tot .v{color:var(--blue)}
+  @media (max-width:1023px){.bymonth .bm.tot{grid-column:1/-1}}
+  .months{margin-top:34px;display:flex;flex-direction:column;gap:11px}
+  details.month{border:1px solid var(--line);border-radius:14px;background:var(--panel);overflow:hidden}
+  details.month[open]{border-color:#2b3f60}
+  details.month>summary{list-style:none;cursor:pointer;padding:20px;min-height:56px;
+    display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  details.month>summary::-webkit-details-marker{display:none}
+  details.month>summary:hover{background:#111116}
+  details.month .ml{font-family:var(--head);font-weight:700;font-size:1.1rem}
+  details.month .mv{margin-left:auto;font-family:var(--head);font-weight:800;
+    letter-spacing:-.03em;font-size:clamp(1.4rem,4.6vw,2rem);line-height:1}
+  details.month .chev{color:var(--blue);font-size:1.15rem;transition:transform .2s}
+  details.month[open]>summary .chev{transform:rotate(180deg)}
+  details.month>.inner{padding:2px 20px 24px;border-top:1px solid var(--line)}
+  .mmeta{color:var(--muted);font-size:.87rem;padding:16px 0 2px}
+  .mmeta b{color:#fff;font-weight:600}
+  @media(max-width:560px){
+    details.month>summary{padding:18px 16px}
+    details.month .chev{order:1;margin-left:auto}
+    details.month .mv{order:2;flex-basis:100%;margin-left:0;margin-top:4px}
+  }
+
+  /* ---------- DETAIL DISCLOSURE ---------- */
+  details.all{margin-top:22px;border:1px solid var(--line);border-radius:14px;background:var(--panel);overflow:hidden}
+  details.all>summary{list-style:none;cursor:pointer;padding:0 20px;min-height:56px;
+    display:flex;align-items:center;gap:12px;font-family:var(--head);font-weight:700;font-size:.95rem}
+  details.all>summary::-webkit-details-marker{display:none}
+  details.all>summary .c{color:var(--muted);font-family:var(--body);font-weight:400;font-size:.88rem}
+  details.all>summary .chev{margin-left:auto;color:var(--blue);font-size:1.1rem;transition:transform .2s}
+  details.all[open]>summary .chev{transform:rotate(180deg)}
+  details.all>summary:hover{background:#111116}
+  details.all .inner{padding:4px 20px 24px;border-top:1px solid var(--line)}
+
+  /* ---------- CAMPAIGN + TRIAL GRID ---------- */
+  .camp{margin-top:30px}
+  .camp-note{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:baseline;
+    padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:18px}
+  .camp-note .t{font-family:var(--head);font-size:1.05rem;font-weight:700}
+  .camp-note .m{color:var(--muted);font-size:.86rem}
+  .camp-note .m b{color:var(--blue)}
+  .camp-note .note{color:var(--muted2);font-size:.86rem;flex-basis:100%;max-width:70ch}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:11px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px;
+    display:flex;flex-direction:column;gap:7px;position:relative;
+    transition:transform .15s,border-color .15s}
+  .card:hover{transform:translateY(-2px);border-color:#2f4f86}
+  .card .rank{position:absolute;top:11px;right:12px;font-size:.68rem;color:var(--muted2);font-weight:700}
+  .card .cv{font-family:var(--head);font-size:1.45rem;font-weight:800;letter-spacing:-.02em}
+  .card.top .cv{color:var(--blue)}
+  .card .cl{color:var(--muted);font-size:.66rem;text-transform:uppercase;letter-spacing:.09em}
+  a.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;
+    text-decoration:none;color:var(--text);background:#15151A;border:1px solid var(--line);
+    border-radius:9px;padding:0 13px;font-size:.79rem;font-weight:600;margin-top:auto;
+    transition:background .15s,border-color .15s}
+  a.btn:hover{background:#1D1D24;border-color:var(--blue)}
+  a.btn.p{background:var(--blue);border-color:var(--blue)}
+  a.btn.p:hover{background:#3A90FF}
+  a.btn svg{width:14px;height:14px;flex:none}
+
+  /* ---------- LINE ITEMS ---------- */
+  .items{margin-top:32px;border-top:1px solid var(--line)}
+  .item{display:grid;grid-template-columns:186px 1fr;gap:24px;padding:19px 0;
+    border-bottom:1px solid var(--line);align-items:baseline}
+  .item dt{color:var(--muted);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase}
+  .item dd{font-size:1rem}
+  .item dd b{font-weight:600}
+  .item dd .note{color:var(--muted);display:block;margin-top:6px;font-size:.9rem}
+  @media(max-width:640px){.item{grid-template-columns:1fr;gap:7px}}
+  @media(max-width:560px){
+    details.all .inner{padding:2px 13px 18px}
+    .grid{grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:9px}
+    .card{padding:12px 11px;gap:6px}
+    .card .cv{font-size:1.25rem}
+    .card .rank{top:9px;right:10px}
+    a.btn{padding:0 9px;font-size:.75rem}
+  }
+
+  /* ---------- THE ASK ---------- */
+  .ask{margin-top:34px;border:1px solid #1d3f73;border-radius:16px;overflow:hidden}
+  .ask .top{background:linear-gradient(135deg,rgba(20,121,255,.13),rgba(0,0,0,0));padding:32px 26px}
+  .askline{display:flex;flex-wrap:wrap;align-items:baseline;gap:13px;padding:17px 0;border-top:1px solid var(--line)}
+  .ask .top .askline:first-child{border-top:0;padding-top:0}
+  .askline .n{font-family:var(--head);font-weight:800;letter-spacing:-.03em;
+    font-size:clamp(1.55rem,5.2vw,2.4rem);line-height:1}
+  .askline .n.b{color:var(--blue)}
+  .askline .t{color:var(--muted);font-size:.96rem;flex:1;min-width:200px}
+  @media(max-width:620px){
+    .ask .top{padding:26px 18px}
+    .ask .foot{padding:18px 18px}
+    .askline{gap:6px;padding:15px 0}
+    .askline .t{flex-basis:100%;min-width:0}
+  }
+  .ask .foot{padding:21px 26px;border-top:1px solid #1d3f73;background:#08080A;color:var(--muted);font-size:.94rem}
+  .ask .foot b{color:#fff;font-weight:600}
+  .fee{display:flex;flex-wrap:wrap;align-items:baseline;gap:9px 15px;margin-top:7px}
+  .fee .amt{font-family:var(--head);font-weight:700;font-size:1.12rem}
+  .fee .cmp{color:var(--muted);font-size:.87rem}
+
+  /* ---------- CHIPS ---------- */
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+  .chip{border:1px solid var(--line);border-radius:30px;padding:7px 14px;font-size:.83rem;color:var(--muted)}
+  .chip b{color:#fff;font-weight:600}
+
+  /* ---------- ME ---------- */
+  .me{display:grid;grid-template-columns:190px 1fr;gap:32px;align-items:start;margin-top:34px}
+  .me img{width:190px;height:190px;object-fit:cover;border-radius:14px;border:1px solid var(--line)}
+  .me .lines p{margin-bottom:11px;color:var(--muted)}
+  .me .lines p b{color:#fff;font-weight:600}
+  .me .cta{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
+  @media(max-width:640px){.me{grid-template-columns:1fr}.me img{width:145px;height:145px}}
+
+  footer{border-top:1px solid var(--line);padding:38px 0 54px;color:var(--muted2);font-size:.81rem}
+  footer .mk{font-family:var(--head);font-weight:800;color:var(--blue);font-size:1.05rem;margin-bottom:7px}
+
+  .reveal{opacity:0;transform:translateY(15px);transition:opacity .55s ease,transform .55s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+
+<nav><div class="inner">
+  <span class="mark">1win</span><span class="x">× Kyle Zellner</span>
+  <span class="links">
+    <a class="navlink" href="#s1">Results</a>
+    <a class="navlink" href="#s5">Where this goes</a>
+    <a class="navlink keep" href="#s6">The ask</a>
+    <a class="navlink" href="#s7">Terms</a>
+  </span>
+</div></nav>
+
+<header class="hero">
+  <div class="glow"></div>
+  <div class="wrap">
+    <div class="herogrid">
+      <div>
+        <div class="eyebrow">1win × Kyle Zellner</div>
+        <h1>Three months.<br><em id="heroViews">—</em> views.</h1>
+        <p class="sub" id="heroSub">—</p>
+        <div class="cta" style="margin-top:26px"><a class="btn p" href="#s6">See the proposal &nbsp;→</a></div>
+      </div>
+      <div class="shot" id="heroShot"></div>
+    </div>
+
+    <div class="goal">
+      <div class="track"><div class="mark" id="goalMark"></div><div class="fill" id="goalFill"></div></div>
+      <div class="cap"><span>0</span><span id="goalRight">—</span></div>
+    </div>
+
+    <div class="stats" id="heroStats"></div>
+  </div>
+</header>
+
+<!-- 01 — RESULTS -->
+<section id="s1"><div class="wrap reveal">
+  <div class="sec-num">01 — Month by month</div>
+  <h2>Here is every 1win video, grouped by the month it was posted.</h2>
+  <p class="lede">The three months ran from June 19 to September 19, so they cover four calendar months.</p>
+  <div class="bymonth" id="byMonth"></div>
+  <dl class="items" id="s1items"></dl>
+  <div class="months" id="monthRows"></div>
+</div></section>
+
+<!-- 02 — WHERE THIS GOES -->
+<section id="s5"><div class="wrap reveal">
+  <div class="sec-num">02 — Where this goes</div>
+  <h2>I want to keep building this with 1win.</h2>
+  <dl class="items">
+    <div class="item"><dt>Worldwide</dt><dd>I am on the road constantly and shoot where the content is. These three months were Brazil, Sweden, Turkey and Switzerland — helicopter exits and hot air balloon jumps.</dd></div>
+    <div class="item"><dt>Stunts</dt><dd>I can help build and coordinate them, not just film them — aircraft, crew, permits, safety and athletes.</dd></div>
+    <div class="item"><dt>Talent</dt><dd>Callie Rounds came to 1win through me. I am inside the global skydiving community and happy to keep bringing people in.</dd></div>
+    <div class="item"><dt>Why six months</dt><dd>Month to month made sense while this was a test. Six months lets me build around 1win — plan the travel, plan the stunts, and commit the calendar.</dd></div>
+  </dl>
+</div></section>
+
+<!-- 06 — THE ASK -->
+<section id="s6"><div class="wrap reveal">
+  <div class="sec-num">03 — The ask</div>
+  <h2>Same rate.</h2>
+  <div class="ask">
+    <div class="top">
+      <div class="askline"><span class="n b" id="askTerm">—</span><span class="t">month term.</span></div>
+      <div class="askline"><span class="n" id="askMonthly">—</span><span class="t">views a month, measured cumulatively — not month by month.</span></div>
+      <div class="askline"><span class="n" id="askCum">—</span><span class="t">views across the term. That is the number that counts.</span></div>
+      <div class="askline"><span class="n">Same</span><span class="t">rate per thousand views that 1win pays today. The rate does not change — only the volume.</span></div>
+    </div>
+    <div class="foot" id="askFoot">—</div>
+  </div>
+  <p class="lede">Some months break out and some do not. Over six months, the total is what counts.</p>
+</div></section>
+
+<!-- 07 — TERMS -->
+<section id="s7"><div class="wrap reveal">
+  <div class="sec-num">04 — Terms</div>
+  <h2>The agreement.</h2>
+  <dl class="items">
+    <div class="item"><dt>Term</dt><dd id="tTerm">—</dd></div>
+    <div class="item"><dt>Views</dt><dd id="tMeasure">—</dd></div>
+    <div class="item"><dt>Posts</dt><dd>Minimum two feed posts a month. Trial variations run continuously on top, at no additional cost.</dd></div>
+    <div class="item"><dt>If it falls short</dt><dd id="tTrue">—</dd></div>
+    <div class="item"><dt>If it's hit early</dt><dd>The posting commitment runs the full six months. 30,000,000 is a benchmark, not a finish line — reaching it early does not shorten the term or reduce the fee.</dd></div>
+    <div class="item"><dt>Exclusivity</dt><dd>Online casino and sportsbook operators only, for the term.</dd></div>
+    <div class="item"><dt>Referrals</dt><dd>Unchanged from the current agreement — any creator I bring on carries a one-time 10% fee.</dd></div>
+    <div class="item"><dt>Stunts</dt><dd>Stunts and projects are excluded from this agreement. They sit outside the retainer and are quoted separately.</dd></div>
+    <div class="item"><dt>Fee</dt><dd><div class="fee"><span class="amt" id="tFee">—</span><span class="cmp" id="tCmp">—</span></div></dd></div>
+  </dl>
+</div></section>
+
+<!-- 08 — ME -->
+<section id="s8"><div class="wrap reveal">
+  <div class="sec-num">05 — The creator</div>
+  <h2>Kyle Zellner</h2>
+  <div class="me">
+    <img src="photos/kyle.jpg" alt="Kyle Zellner">
+    <div class="lines">
+      <div class="cta">
+        <a class="btn p" href="mailto:kylezellner2@gmail.com">kylezellner2@gmail.com</a>
+        <a class="btn" href="https://www.instagram.com/kyle.zellner/" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn" href="https://www.facebook.com/people/Kylezellner/61590668937779/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="mk">1win</div>
+</div></footer>
+
+<script>
+/* ============================================================================
+   THE ASK — the only numbers typed by hand. Change them here and the whole
+   deck re-words itself. Everything else is generated from the three monthly
+   reports by tools/build-1win-cumulative.mjs.
+   ============================================================================ */
+const ASK = {
+  termMonths: 6,
+  monthlyFee: 25000,
+  viewsPerMonth: 5000000,
+  trueUpCapMonths: 3,
+  marketCpmLow: 10,
+  marketCpmHigh: 25
+};
+ASK.cumulative = ASK.viewsPerMonth * ASK.termMonths;
+ASK.cpm = ASK.monthlyFee / (ASK.viewsPerMonth / 1000);
+
+/* ==== DATA:START — generated by tools/build-1win-cumulative.mjs ==== */
+const DATA = {
+  "months": [
+    {
+      "key": "2026-06",
+      "label": "June",
+      "range": "Jun 21 \u2013 Jun 22",
+      "inProgress": false,
+      "views": 4522781,
+      "plus": "4.5M+",
+      "posts": 14,
+      "feedPosts": 1,
+      "trialPosts": 13,
+      "groups": [
+        {
+          "name": "Campaign 1",
+          "note": "",
+          "total": 4522781,
+          "videos": [
+            [
+              "https://www.instagram.com/reel/DZ2TYtSMA7m/",
+              1365208
+            ],
+            [
+              "https://www.instagram.com/reel/DZ5Tm6XMO6P/",
+              752659
+            ],
+            [
+              "https://www.instagram.com/reel/DZ2g6N4sOvQ/",
+              411301
+            ],
+            [
+              "https://www.instagram.com/reel/DZ5MhOdM7M5/",
+              208224
+            ],
+            [
+              "https://www.instagram.com/reel/DZ3JeBAhUWe/",
+              181061
+            ],
+            [
+              "https://www.instagram.com/reel/DZ2ac8jsqDk/",
+              134689
+            ],
+            [
+              "https://www.instagram.com/reel/DZ5M1MasH4y/",
+              44909
+            ],
+            [
+              "https://www.instagram.com/reel/DZ2Z06NsS-k/",
+              36044
+            ],
+            [
+              "https://www.instagram.com/reel/DZ2rQEhMGFu/",
+              20288
+            ],
+            [
+              "https://www.instagram.com/reel/DZ2jVRFM3yo/",
+              14224
+            ],
+            [
+              "https://www.instagram.com/reel/DZ3I9M1hRh5/",
+              10356
+            ],
+            [
+              "https://www.instagram.com/reel/DZ2arcKMApq/",
+              10278
+            ],
+            [
+              "https://www.instagram.com/reel/DZ2vTMeMfQj/",
+              6367
+            ]
+          ],
+          "collabs": [
+            {
+              "url": "https://www.instagram.com/reel/DZ2hzX7sHcK/",
+              "views": 1327173,
+              "img": "img/poster2.jpg",
+              "badge": "\u2605 Selected Collab",
+              "role": "Official Collaboration"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "2026-07",
+      "label": "July",
+      "range": "Jul 5 \u2013 Jul 26",
+      "inProgress": false,
+      "views": 19007005,
+      "plus": "19M+",
+      "posts": 39,
+      "feedPosts": 4,
+      "trialPosts": 35,
+      "groups": [
+        {
+          "name": "Campaign 2",
+          "note": "",
+          "total": 4624348,
+          "videos": [
+            [
+              "https://www.instagram.com/reel/Dabt_t9M1Av/",
+              1676348
+            ]
+          ],
+          "collabs": [
+            {
+              "url": "https://www.instagram.com/reel/DabGH8IsHBu/",
+              "views": 2948000,
+              "img": "img/cover-DabGH8IsHBu.jpg",
+              "badge": "\u2605 Tagged Feed Post",
+              "role": "Tagged Feed Post"
+            }
+          ]
+        },
+        {
+          "name": "Additional 1win Posts",
+          "note": "Standalone posts created for 1win outside the main campaigns.",
+          "total": 1361858,
+          "videos": [
+            [
+              "https://www.instagram.com/reel/Dacz455sbi7/",
+              1201919
+            ],
+            [
+              "https://www.instagram.com/reel/Dac0_FqMCeB/",
+              76082
+            ],
+            [
+              "https://www.instagram.com/reel/DaczD5ts8NQ/",
+              38746
+            ],
+            [
+              "https://www.instagram.com/reel/Dabta9JsmAm/",
+              17494
+            ],
+            [
+              "https://www.instagram.com/reel/Dac8tRzMI5O/",
+              6151
+            ],
+            [
+              "https://www.instagram.com/reel/DadXb78Mnju/",
+              6020
+            ],
+            [
+              "https://www.instagram.com/reel/Dac5Er2MjzN/",
+              3961
+            ],
+            [
+              "https://www.instagram.com/reel/Dac7OoesC5d/",
+              3914
+            ],
+            [
+              "https://www.instagram.com/reel/DadV7Fvs7M3/",
+              3550
+            ],
+            [
+              "https://www.instagram.com/reel/DadNNHhs3pu/",
+              2150
+            ],
+            [
+              "https://www.instagram.com/reel/DadNNGxMfgS/",
+              1871
+            ]
+          ],
+          "collabs": []
+        },
+        {
+          "name": "Campaign 3",
+          "note": "",
+          "total": 5242621,
+          "videos": [
+            [
+              "https://www.instagram.com/reel/DakTcrqsBMA/",
+              1446374
+            ],
+            [
+              "https://www.instagram.com/reel/Dajg46YseRH/",
+              823975
+            ],
+            [
+              "https://www.instagram.com/reel/Dai_NlphFLc/",
+              341893
+            ],
+            [
+              "https://www.instagram.com/reel/DajirwAsCNp/",
+              235725
+            ],
+            [
+              "https://www.instagram.com/reel/DajkaAXM8iI/",
+              191174
+            ],
+            [
+              "https://www.instagram.com/reel/DajR9ksM9MZ/",
+              186210
+            ],
+            [
+              "https://www.instagram.com/reel/DarELsnMQac/",
+              100813
+            ],
+            [
+              "https://www.instagram.com/reel/DanNqdPMcUx/",
+              36906
+            ],
+            [
+              "https://www.instagram.com/reel/DajhXFasU81/",
+              36306
+            ],
+            [
+              "https://www.instagram.com/reel/DajagTbMLbF/",
+              21399
+            ],
+            [
+              "https://www.instagram.com/reel/Dai__DNBSyp/",
+              8962
+            ],
+            [
+              "https://www.instagram.com/reel/Dai9mdSBSd1/",
+              7719
+            ],
+            [
+              "https://www.instagram.com/reel/DajAjM2hFyh/",
+              7576
+            ],
+            [
+              "https://www.instagram.com/reel/Dai9YGUBOuU/",
+              3134
+            ],
+            [
+              "https://www.instagram.com/reel/Dai8JnDhPpx/",
+              1960
+            ]
+          ],
+          "collabs": [
+            {
+              "url": "https://www.instagram.com/reel/Dai-UiZhkyc/",
+              "views": 1792495,
+              "img": "img/cover-Dai-UiZhkyc.jpg",
+              "badge": "\u2605 Selected Collab",
+              "role": "Official Collaboration"
+            }
+          ]
+        },
+        {
+          "name": "Campaign 4",
+          "note": "",
+          "total": 5850911,
+          "videos": [
+            [
+              "https://www.instagram.com/reel/DaydLDEsPfg/",
+              2649995
+            ],
+            [
+              "https://www.instagram.com/reel/DaycnQHsRXQ/",
+              1056244
+            ],
+            [
+              "https://www.instagram.com/reel/Daybe7eMNkz/",
+              356219
+            ],
+            [
+              "https://www.instagram.com/reel/Da8c_MCxrgw/",
+              155174
+            ]
+          ],
+          "collabs": [
+            {
+              "url": "https://www.instagram.com/reel/Da8bLg3O2U2/",
+              "views": 1633279,
+              "img": "img/cover-Da8bLg3O2U2.jpg",
+              "badge": "\u2605 Tagged Feed Post",
+              "role": "Tagged Feed Post"
+            }
+          ]
+        },
+        {
+          "name": "Campaign 5",
+          "note": "",
+          "total": 1927267,
+          "videos": [
+            [
+              "https://www.instagram.com/reel/DbLyoI4M5Kj/",
+              303041
+            ],
+            [
+              "https://www.instagram.com/reel/DbQWZtSsn9e/",
+              16817
+            ],
+            [
+              "https://www.instagram.com/reel/DbONHzNMUtH/",
+              12834
+            ],
+            [
+              "https://www.instagram.com/reel/DbQzNDtsDCY/",
+              10277
+            ]
+          ],
+          "collabs": [
+            {
+              "url": "https://www.instagram.com/reel/DbLzbT_MHXU/",
+              "views": 1584298,
+              "img": "img/cover-DbLzbT_MHXU-v2.jpg",
+              "badge": "\u2605 Selected Collab",
+              "role": "Official Collaboration"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "2026-08",
+      "label": "August",
+      "range": "Aug 4 \u2013 Aug 31",
+      "inProgress": false,
+      "views": 37292978,
+      "plus": "37M+",
+      "posts": 21,
+      "feedPosts": 3,
+      "trialPosts": 18,
+      "groups": [
+        {
+          "name": "Campaign 4",
+          "note": "",
+          "total": 34880141,
+          "videos": [
+            [
+              "https://www.instagram.com/reel/Db66OhOs5fw/",
+              11234
+            ]
+          ],
+          "collabs": [
+            {
+              "url": "https://www.instagram.com/reel/Db6Mmzqs8mP/",
+              "views": 34868907,
+              "img": "img/cover-Db6Mmzqs8mP.jpg",
+              "badge": "\u2605 Tagged Feed Post",
+              "role": "Tagged Feed Post"
+            }
+          ]
+        },
+        {
+          "name": "Campaign 6",
+          "note": "",
+          "total": 1254063,
+          "videos": [
+            [
+              "https://www.instagram.com/reel/DbvY-WxMoA3/",
+              193402
+            ],
+            [
+              "https://www.instagram.com/reel/Db0eqzxsC38/",
+              83337
+            ],
+            [
+              "https://www.instagram.com/reel/DbmxmInMvQH/",
+              74498
+            ],
+            [
+              "https://www.instagram.com/reel/Dbvs3k5MyUV/",
+              19820
+            ],
+            [
+              "https://www.instagram.com/reel/Dbvt0QDstf6/",
+              9930
+            ],
+            [
+              "https://www.instagram.com/reel/DbvtbOasukp/",
+              4910
+            ]
+          ],
+          "collabs": [
+            {
+              "url": "https://www.instagram.com/reel/DbvX_Z9s70L/",
+              "views": 868166,
+              "img": "img/cover-DbvX_Z9s70L.jpg",
+              "badge": "\u2605 Tagged Feed Post",
+              "role": "Tagged Feed Post"
+            }
+          ]
+        },
+        {
+          "name": "Campaign 7",
+          "note": "",
+          "total": 516922,
+          "videos": [
+            [
+              "https://www.instagram.com/reel/Dcbg0OEI5_d/",
+              126077
+            ],
+            [
+              "https://www.instagram.com/reel/DctD6a8oiyn/",
+              22315
+            ],
+            [
+              "https://www.instagram.com/reel/DctEv4Vod7a/",
+              17413
+            ],
+            [
+              "https://www.instagram.com/reel/DctDbMhozir/",
+              13138
+            ]
+          ],
+          "collabs": [
+            {
+              "url": "https://www.instagram.com/reel/DcoCUR-oY51/",
+              "views": 337979,
+              "img": "img/cover-DcoCUR-oY51.jpg",
+              "badge": "\u2605 Tagged Feed Post",
+              "role": "Tagged Feed Post"
+            }
+          ]
+        },
+        {
+          "name": "Sweden Heli Jump",
+          "note": "Trial variations cut from the Sweden helicopter jump.",
+          "total": 371248,
+          "videos": [
+            [
+              "https://www.instagram.com/reel/Dcl3i6VonZs/",
+              208595
+            ],
+            [
+              "https://www.instagram.com/reel/DchFX4Zou-X/",
+              100381
+            ],
+            [
+              "https://www.instagram.com/reel/DcnktVHoHRA/",
+              22260
+            ],
+            [
+              "https://www.instagram.com/reel/DchFCJ8oj9O/",
+              20355
+            ],
+            [
+              "https://www.instagram.com/reel/Dcl3CQ0IlIv/",
+              17851
+            ],
+            [
+              "https://www.instagram.com/reel/Dcl1P6WIz2z/",
+              1806
+            ]
+          ],
+          "collabs": []
+        },
+        {
+          "name": "Repurposed Content",
+          "note": "Existing footage recut and run in Trials for extra reach at no additional production cost.",
+          "total": 270604,
+          "videos": [
+            [
+              "https://www.instagram.com/reel/DcnhbLoI8XO/",
+              270604
+            ]
+          ],
+          "collabs": []
+        }
+      ]
+    },
+    {
+      "key": "2026-09",
+      "label": "September",
+      "range": "Sep 4 \u2013 Sep 5",
+      "inProgress": false,
+      "views": 9791137,
+      "plus": "9.7M+",
+      "posts": 7,
+      "feedPosts": 0,
+      "trialPosts": 7,
+      "groups": [
+        {
+          "name": "Swiss Heli Jump",
+          "note": "Two separate helicopter jumps, shot on different days and cut together into a single film.",
+          "total": 9791137,
+          "videos": [
+            [
+              "https://www.instagram.com/reel/Dc56xhuI4qa/",
+              4570469
+            ],
+            [
+              "https://www.instagram.com/reel/Dc5vzTCoxxG/",
+              2617449
+            ],
+            [
+              "https://www.instagram.com/reel/Dc52eWtovFw/",
+              1058681
+            ],
+            [
+              "https://www.instagram.com/reel/Dc5qLIVIqiL/",
+              1049597
+            ],
+            [
+              "https://www.instagram.com/reel/Dc6DN4XM_xo/",
+              373770
+            ],
+            [
+              "https://www.instagram.com/reel/Dc3fwaHoDyf/",
+              107028
+            ],
+            [
+              "https://www.instagram.com/reel/Dc5ujVIoS0l/",
+              14143
+            ]
+          ],
+          "collabs": []
+        }
+      ]
+    }
+  ],
+  "total": 70613901,
+  "contracted": 6000000,
+  "multiple": 11.8,
+  "startFollowers": 62000,
+  "nowInstagram": 172000,
+  "nowFacebook": 201000,
+  "totalPlus": "70M+"
+};
+/* ==== DATA:END ==== */
+
+/* ---------------------------------------------------------------- helpers */
+const n = x => x.toLocaleString("en-US");
+const money = x => "$" + x.toLocaleString("en-US");
+const compact = x => x >= 1e6 ? +(x / 1e6).toFixed(x >= 1e7 ? 1 : 2) + "M"
+                   : x >= 1e3 ? Math.round(x / 1e3) + "K" : String(x);
+const set = (id, html) => { const el = document.getElementById(id); if (el) el.innerHTML = html; };
+const ig = () => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>';
+
+/* Hero image — change this one line to swap it.
+   Currently the Month One Campaign 1 flagship: on the helicopter skid at sunset. */
+const heroCover = "img/cover-Dai-UiZhkyc.jpg";
+
+/* ------------------------------------------------------------------- hero */
+set("heroViews", n(DATA.total));
+set("heroSub", `Contracted for ${n(DATA.contracted)} across the three months. `
+             + `Delivered ${DATA.multiple}× that. A proposal for the next ${ASK.termMonths} months.`);
+if (heroCover) document.getElementById("heroShot").style.backgroundImage = `url('${heroCover}')`;
+
+set("goalRight", `<b>${Math.round(DATA.total / DATA.contracted * 100)}%</b> of the ${compact(DATA.contracted)} contracted`);
+document.getElementById("goalMark").style.left = (DATA.contracted / DATA.total * 100) + "%";
+setTimeout(() => { document.getElementById("goalFill").style.width = "100%"; }, 250);
+
+[["b", n(DATA.total), "Views delivered"],
+ ["b", DATA.multiple + "×", "Of contracted volume"]
+].forEach(([cls, v, l]) => {
+  const d = document.createElement("div"); d.className = "s";
+  d.innerHTML = `<div class="v ${cls}">${v}</div><div class="l">${l}</div>`;
+  document.getElementById("heroStats").appendChild(d);
+});
+
+/* ------------------------------------------------------------- 01 results */
+
+[["Contracted", `${n(DATA.contracted)} views across the three months.`],
+ ["Delivered",  `<b>${n(DATA.total)} views.</b> ${DATA.multiple}× the contracted volume.`],
+ ["Audience",   `<b>${n(DATA.startFollowers)} followers when this started. ${n(DATA.nowInstagram + DATA.nowFacebook)} today.</b> ${n(DATA.nowInstagram)} on Instagram, ${n(DATA.nowFacebook)} on Facebook.`]
+].forEach(([k, v]) => {
+  const d = document.createElement("div"); d.className = "item";
+  d.innerHTML = `<dt>${k}</dt><dd>${v}</dd>`;
+  document.getElementById("s1items").appendChild(d);
+});
+
+/* ---------------------------------------------- the three months, collapsed */
+/* Level 0: one row per month, total views only.
+   Level 1 (open it): the feed posts.
+   Level 2 (open that): every trial variation.                                */
+let monthsHTML = "";
+DATA.months.forEach(m => {
+  let inner = `<div class="mmeta"><b>${m.posts}</b> videos posted ${m.range}${m.feedPosts ? ` · <b>${m.feedPosts}</b> feed post${m.feedPosts === 1 ? "" : "s"}` : ""} · <b>${m.trialPosts}</b> trial reel${m.trialPosts === 1 ? "" : "s"}</div>`;
+
+  for (const g of m.groups) for (const c of g.collabs) {
+    inner += `<div class="flag">
+      <a class="cover" href="${c.url}" target="_blank" rel="noopener"
+         style="background-image:url('${c.img || ""}')" aria-label="Watch reel">
+        <span class="play"><svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></span>
+      </a>
+      <div>
+        <span class="badge">${c.badge}</span>
+        <div class="role">${g.name} · ${c.role}</div>
+        <div class="fv">${n(c.views)}</div>
+        <div class="fl">Views</div>
+        <a class="btn p" href="${c.url}" target="_blank" rel="noopener">${ig()} Watch the post</a>
+      </div>
+    </div>`;
+  }
+
+  let camps = "";
+  for (const g of m.groups) {
+    if (!g.videos.length) continue;
+    camps += `<div class="camp">
+      <div class="camp-note">
+        <span class="t">${g.name}${g.collabs.length ? " — trial variations" : ""}</span>
+        <span class="m">${g.collabs.length
+            ? `<b>${g.videos.length}</b> trial variation${g.videos.length === 1 ? "" : "s"} · <b>${compact(g.total)}</b> campaign total`
+            : `<b>${g.videos.length}</b> post${g.videos.length === 1 ? "" : "s"} · <b>${compact(g.total)}</b> views`}</span>
+        ${g.note ? `<span class="note">${g.note}</span>` : ""}
+      </div>
+      <div class="grid">`;
+    g.videos.forEach(([url, v], i) => {
+      camps += `<div class="card${v >= 1e5 ? " top" : ""}">
+        <span class="rank">#${i + 1}</span>
+        <div><div class="cv">${compact(v)}</div><div class="cl">views</div></div>
+        <a class="btn" href="${url}" target="_blank" rel="noopener">${ig()} Watch</a>
+      </div>`;
+    });
+    camps += `</div></div>`;
+  }
+
+  inner += `<details class="all"><summary>Every video
+              <span class="c">${m.posts} videos</span><span class="chev">⌄</span></summary>
+            <div class="inner">${camps}</div></details>`;
+
+  monthsHTML += `<details class="month"><summary>
+      <span class="ml">${m.label}</span>
+      ${m.inProgress ? `<span class="badge">Still running</span>` : ""}
+      <span class="mv">${n(m.views)}</span><span class="chev">⌄</span>
+    </summary><div class="inner">${inner}</div></details>`;
+});
+document.getElementById("monthRows").innerHTML = monthsHTML;
+document.getElementById("byMonth").innerHTML = DATA.months.map(m =>
+  `<div class="bm"><div class="k">${m.label}</div><div class="v">${m.plus}</div><div class="s">${m.posts} videos</div></div>`).join("")
+  + `<div class="bm tot"><div class="k">Total</div><div class="v">${DATA.totalPlus}</div><div class="s">${DATA.months.reduce((a, m) => a + m.posts, 0)} videos</div></div>`;
+
+/* ------------------------------------------------------------- 06 the ask */
+set("askTerm", ASK.termMonths);
+set("askMonthly", n(ASK.viewsPerMonth));
+set("askCum", n(ASK.cumulative));
+set("askFoot",
+  `<b>Miss the number and 1win gets up to ${ASK.trueUpCapMonths} extra months of posting at no cost. `
++ `Hit it early and the posting runs the full term anyway.</b> `
++ `Either way 1win ends up with more than it paid for.`);
+
+/* --------------------------------------------------------------- 07 terms */
+set("tTerm", `${ASK.termMonths} months, paid monthly for the full term.`);
+set("tFee",  `${money(ASK.monthlyFee)} per month`);
+set("tCmp",  `= $${ASK.cpm.toFixed(2)} per thousand views. The same rate as today.`);
+set("tMeasure", `Cumulative across the term — ${n(ASK.cumulative)} views total — rather than `
+              + `${n(ASK.viewsPerMonth)} in each individual month.`);
+set("tTrue", `Short at month ${ASK.termMonths} means production continues at no additional cost until `
+           + `${n(ASK.cumulative)} is reached, for up to ${ASK.trueUpCapMonths} further months.`);
+set("tProtect", `${n(ASK.cumulative)} is a performance benchmark, not a completion trigger. Reaching it early `
+              + `does not shorten the term, reduce the monthly fee or end the posting commitment. `
+              + `If it is reached before month 4, both sides revisit compensation for the remainder in good faith.`);
+set("tChannels", `Instagram (${n(DATA.nowInstagram)}) and Facebook (${n(DATA.nowFacebook)}). `
+               + `The Facebook channel grew from zero during this partnership and carries the content at no additional cost.`);
+
+/* ------------------------------------------------------------------ 08 me */
+
+
+/* -------------------------------------------------------- reveal + nav --- */
+const io = new IntersectionObserver(es => {
+  es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+}, { threshold: .06 });
+document.querySelectorAll(".reveal").forEach(el => {
+  if (el.getBoundingClientRect().top < innerHeight) el.classList.add("in"); else io.observe(el);
+});
+
+const links = [...document.querySelectorAll(".navlink")];
+const pairs = links.map(l => ({ l, sec: document.querySelector(l.getAttribute("href")) })).filter(p => p.sec);
+function activeNav() {
+  let cur = null;
+  for (const p of pairs) if (p.sec.getBoundingClientRect().top <= 90) cur = p;
+  links.forEach(l => l.classList.remove("active"));
+  if (cur) cur.l.classList.add("active");
+}
+addEventListener("scroll", activeNav, { passive: true });
+activeNav();
+</script>
+</body>
+</html>
