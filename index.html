@@ -279,8 +279,8 @@
 <!-- 01 — RESULTS -->
 <section id="s1"><div class="wrap reveal">
   <div class="sec-num">01 — Month by month</div>
-  <h2>Here is every 1win video, grouped by the month it was posted.</h2>
-  <p class="lede">The three months ran from June 19 to September 19, so they cover four calendar months.</p>
+  <h2>Here is every 1win video, grouped by the month it was&nbsp;posted.</h2>
+  <p class="lede">The three months ran from June 19 to September 19, so they cover four calendar&nbsp;months.</p>
   <div class="bymonth" id="byMonth"></div>
   <dl class="items" id="s1items"></dl>
   <div class="months" id="monthRows"></div>
@@ -814,7 +814,7 @@ const DATA = {
         },
         {
           "name": "Repurposed Content",
-          "note": "Existing footage recut and run in Trials for extra reach at no additional production cost.",
+          "note": "Existing footage recut and posted as trial reels for extra reach at no additional production cost.",
           "total": 270604,
           "videos": [
             [
@@ -958,8 +958,8 @@ DATA.months.forEach(m => {
       <div class="camp-note">
         <span class="t">${g.name}${g.collabs.length ? " — trial variations" : ""}</span>
         <span class="m">${g.collabs.length
-            ? `<b>${g.videos.length}</b> trial variation${g.videos.length === 1 ? "" : "s"} · <b>${compact(g.total)}</b> campaign total`
-            : `<b>${g.videos.length}</b> post${g.videos.length === 1 ? "" : "s"} · <b>${compact(g.total)}</b> views`}</span>
+            ? `<b>${g.videos.length}</b> trial variation${g.videos.length === 1 ? "" : "s"} · <b>${compact(g.total)}</b> views in ${m.label}`
+            : `<b>${g.videos.length}</b> video${g.videos.length === 1 ? "" : "s"} · <b>${compact(g.total)}</b> views in ${m.label}`}</span>
         ${g.note ? `<span class="note">${g.note}</span>` : ""}
       </div>
       <div class="grid">`;
